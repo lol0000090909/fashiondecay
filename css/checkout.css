@@ -1,0 +1,144 @@
+body{
+    background:#0b0b0b;
+    font-family:'Montserrat',sans-serif;
+    color:white;
+}
+
+.checkout-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+}
+
+.checkout-box{
+    width:100%;
+    max-width:600px;
+    background:#111;
+    border:1px solid #222;
+    padding:40px;
+    border-radius:20px;
+}
+
+.checkout-box h1{
+    text-align:center;
+    margin-bottom:30px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.checkout-box form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.checkout-box input,
+.checkout-box textarea,
+.checkout-box select{
+    background:#1a1a1a;
+    border:none;
+    padding:15px;
+    color:white;
+    border-radius:10px;
+}
+
+.checkout-box textarea{
+    min-height:120px;
+    resize:none;
+}
+
+.checkout-box button{
+    background:white;
+    color:black;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.checkout-box button:hover{
+    transform:scale(1.03);
+}
+
+.resumen{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:10px;
+}
+.newsletter-box{
+
+    margin-top: 10px;
+    margin-bottom: 20px;
+
+}
+
+.check-container{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #d1d5db;
+    font-size: 13px;
+
+    cursor: pointer;
+
+}
+
+.check-container input{
+
+    width: 16px;
+    height: 16px;
+
+    accent-color: #8b5cf6;
+
+}
+
+.descuento-msg{
+
+    margin-top: 10px;
+
+    color: #8b5cf6;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+}
+
+#cupon{
+
+    width: 100%;
+
+    background: #0a0a0a;
+
+    border: 1px solid #262626;
+
+    padding: 14px;
+
+    color: white;
+
+    margin-bottom: 20px;
+
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+#cupon:focus{
+
+    outline: none;
+
+    border-color: #8b5cf6;
+
+}
+
+.total-final{
+
+    margin-top: 15px;
+
+    font-size: 18px;
+
+}

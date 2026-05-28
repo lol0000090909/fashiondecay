@@ -1,0 +1,198 @@
+/* ================= FAQ HERO ================= */
+body{
+    background:#0a0a0a;
+    color:white;
+    margin:0;
+    padding-top:38px;
+}
+.faq-hero{
+
+    height:55vh;
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url('/aFashionDecay/img/headerP2.jpeg');
+
+    background-size:cover;
+    background-position:center;
+
+    overflow:hidden;
+     margin-top:40px;
+
+}
+
+.faq-content{
+    position:relative;
+    z-index:2;
+}
+
+.faq-mini{
+
+    color:var(--naranja);
+
+    letter-spacing:4px;
+
+    font-size:12px;
+
+    font-family:'Orbitron',sans-serif;
+}
+
+.faq-content h1{
+
+    font-size:70px;
+
+    margin:20px 0;
+
+    font-family:'Orbitron',sans-serif;
+}
+
+.faq-content p{
+
+    color:#bdbdbd;
+
+    max-width:600px;
+
+    margin:auto;
+
+    line-height:1.8;
+}
+
+/* ================= FAQ ================= */
+
+.faq-container{
+
+    max-width:1400px;
+
+    margin:100px auto;
+
+    padding:0 60px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2, 1fr);
+
+    gap:30px;
+}
+
+/* CARD */
+
+.faq-item{
+
+    background:#111;
+
+    border:1px solid #1d1d1d;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.4s;
+}
+
+.faq-item:hover{
+
+    border-color:var(--morado);
+
+    box-shadow:0 0 25px rgba(131,56,236,.25);
+
+    transform:translateY(-3px);
+}
+
+/* PREGUNTA */
+
+.faq-question{
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    padding:28px;
+
+    font-size:15px;
+
+    letter-spacing:1px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    text-align:left;
+
+    font-family:'Montserrat',sans-serif;
+}
+
+/* PLUS */
+
+.faq-question span{
+
+    font-size:24px;
+
+    color:var(--naranja);
+
+    transition:.3s;
+}
+
+/* RESPUESTA */
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .5s ease;
+
+    background:#0c0c0c;
+}
+
+.faq-answer p{
+
+    padding:0 28px 28px;
+
+    color:#9f9f9f;
+
+    line-height:1.8;
+
+    font-size:14px;
+}
+
+/* ACTIVE */
+
+.faq-answer.active{
+
+    max-height:300px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .faq-container{
+
+        grid-template-columns:1fr;
+
+        padding:0 25px;
+    }
+
+    .faq-content h1{
+
+        font-size:45px;
+    }
+
+}

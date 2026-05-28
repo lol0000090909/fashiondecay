@@ -1,0 +1,23 @@
+body {
+ 
+  background-color: rgb(15, 15, 15);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  height: 60px;
+  background-color: black;
+  
+}
+#contenedor-carrito {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 300px));
+  gap: 20px;
+  justify-content: start;
+}
+.card {
+  max-width: 300px;
+  height: 350px;
+}

@@ -1,0 +1,136 @@
+.registro-container{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.9)),
+    url('/aFashionDecay/img/headerP3.jpeg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:60px;
+}
+
+.registro-box{
+    width:500px;
+
+    background:rgba(10,10,10,.75);
+
+    backdrop-filter:blur(10px);
+
+    padding:50px;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    box-shadow:0 0 30px rgba(131,56,236,.25);
+}
+
+.registro-box h1{
+    font-family:'Orbitron', sans-serif;
+
+    font-size:40px;
+
+    margin-bottom:10px;
+}
+
+.registro-box p{
+    color:#aaa;
+
+    margin-bottom:30px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.doble{
+    display:flex;
+    gap:15px;
+}
+
+input,
+textarea{
+    width:100%;
+
+    padding:15px;
+
+    background:#111;
+
+    border:1px solid #222;
+
+    color:white;
+
+    font-family:'Montserrat', sans-serif;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+    border:1px solid var(--morado);
+
+    box-shadow:0 0 10px rgba(131,56,236,.4);
+}
+
+textarea{
+    resize:none;
+
+    height:90px;
+}
+
+.fecha-label{
+    color:#888;
+
+    font-size:14px;
+}
+
+.terminos{
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    font-size:14px;
+}
+
+.terminos a{
+    color:var(--naranja);
+
+    text-decoration:none;
+}
+
+button{
+    margin-top:10px;
+}
+.registro-link{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.registro-link p{
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.registro-link a{
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.registro-link a:hover{
+    background: white;
+    color: black;
+}
